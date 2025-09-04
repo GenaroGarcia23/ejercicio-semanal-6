@@ -1,0 +1,33 @@
+h1{
+    background-color: rgb(24, 240, 71);
+    padding: 10x;
+    text-align: center;
+    margin: 200 px;
+    color: rgb(255, 255, 255);
+}
+
+p{
+    color: blue;
+    text-align: center;
+    font-weight: bold;
+}
+
+h3{
+    color:  rgb(250, 0, 0);
+
+}
+
+.negrita{
+     color: blue;
+    text-align: center;
+    font-style: italic;
+
+}
+img{
+    border-radius: 50%;
+}
+
+a{
+   text-decoration: underline; 
+}
+
